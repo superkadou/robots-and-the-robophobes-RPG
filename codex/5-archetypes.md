@@ -10,7 +10,7 @@ Chaque Métier apporte :
 
 ---
 
-## ⚔️ 1. LE VETERAN
+## ⚔️ 1. VETERAN
 *L'expert de la violence appliquée, de la balistique et de la survie en milieu hostile.*
 
 * **Entrainement :** $+1$ **AGIR** ou **RÉSISTER**
@@ -20,7 +20,7 @@ Chaque Métier apporte :
 
 ---
 
-## 🩺 2. LE MEDIC
+## 🩺 2. MEDIC
 *Le spécialiste des fluides, de la traumatologie et de l'intégration bionique.*
 
 * **Entrainement :** $+1$ **RÉSISTER** ou **PERCEVOIR**
@@ -30,7 +30,7 @@ Chaque Métier apporte :
   
 ---
 
-## 💻 3. LE HACKER
+## 💻 3. HACKER
 *Le fantôme du sous-réseau, maître des payloads et de la guerre algorithmique.*
 
 * **Entrainement :** $+1$ **AGIR** ou **AFFECTER**
@@ -40,7 +40,7 @@ Chaque Métier apporte :
   
 ---
 
-## 🔧 4. L'INGENIEUR
+## 🔧 4. INGENIEUR
 *Le créateur de sur-mesure, maître de l'électronique et du surcadencement matériel.*
 
 * **Entrainement Favorite :** $+1$ **AGIR** ou **PERCEVOIR**
@@ -50,7 +50,7 @@ Chaque Métier apporte :
 
 ---
 
-## 🚗 5. LE CONTREBANDIER
+## 🚗 5. CONTREBANDIER
 *L'extension organique des machines, des vecteurs lourds et des convois.*
 
 * **Entrainement :** $+1$ **AGIR** ou **PERCEVOIR**
@@ -60,7 +60,7 @@ Chaque Métier apporte :
 
 ---
 
-## 🤝 6. L'INDIC
+## 🤝 6. INDIC
 *Le courtier d'informations, maître du réseau humain et des contrats du marché noir.*
 
 * **Entrainement Favorite :** $+1$ **AFFECTER** ou **PERCEVOIR**
@@ -70,7 +70,7 @@ Chaque Métier apporte :
 
 ---
 
-## 🎸 7. L'INFLUENCEUR
+## 🎸 7. INFLUENCEUR
 *La voix de la rue, l'émeutier urbain et le maître de la manipulation des masses.*
 
 * **Entrainement :** $+1$ **AFFECTER** ou **PERCEVOIR**
@@ -80,7 +80,7 @@ Chaque Métier apporte :
   
 ---
 
-## 🏢 8. LE BUREAUCRATE
+## 🏢 8. BUREAUCRATE
 *Le requin de la haute finance, maître des ressources institutionnelles et du chantage.*
 
 * **Entrainement Favorite :** $+1$ **AFFECTER** ou **RÉSISTER**
@@ -90,7 +90,7 @@ Chaque Métier apporte :
 
 ---
 
-## 📰 9. LE REPORTER
+## 📰 9. REPORTER
 *Le chien de garde du système, capable d'exposer la vérité ou d'orchestrer le chaos informationnel.*
 
 * **Entrainement :** $+1$ **PERCEVOIR** ou **AFFECTER**
@@ -100,7 +100,7 @@ Chaque Métier apporte :
   
 ---
 
-## 🚔 10. LE GENDARME
+## 🚔 10. GENDARME
 *Le bras armé de la loi ou de la sécurité privée, maître de la procédure et du profilage.*
 
 * **Entrainement :** $+1$ **PERCEVOIR** ou **AGIR**
