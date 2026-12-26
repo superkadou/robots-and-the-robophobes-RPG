@@ -17,7 +17,8 @@ Chaque dé produit un résultat selon sa face, indépendamment de sa valeur num�
 * **Face 1  :** 🔴 **ROUGE** 
 * **Face 2 :** 🟢 **VERT** 
 * **Face 3 :** 🔵 **BLEU** 
-* **Faces 4-5 :** 🌟 **JOKER**
+* **Face 4 :** 🌟 **JOKER**
+* **Face 5:**  **BLANCHE**
 * **Face 6 :** 🖤 **NOIRE** 
 
 ---
@@ -30,6 +31,7 @@ Pour qu'un dé compte comme un **Succès (S)**, sa couleur doit **impérativemen
 * **Test basé sur 🔵 Esprit :** Seuls les dés donnant une face 🔵 **Bleue** comptent comme des succès.
 * **Test basé sur 🟢 Âme :** Seuls les dés donnant une face 🟢 **Verte** comptent comme des succès.
 * Dans tous les cas les dés donnant une face 🌟 **Joker** comptent comme un succès.
+* Dans tous les cas les dés donnant une face **Blanche** ne comptent pas.
 * Dans tous les cas les dés donnant une face 🖤 **Noire** retirent un succès.
 
 ---
